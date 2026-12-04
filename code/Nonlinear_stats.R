@@ -6,8 +6,6 @@ library("ggplot2")
 library("BayesFR")
 library("rTPC")
 
-setwd("~/Nextcloud/Nonlinear models workshop/slides")
-
 # Part 2 -----------------------------------------------------------------------
 
 df <- df_Hossie_and_Murray_2010_OECOLOGIA
